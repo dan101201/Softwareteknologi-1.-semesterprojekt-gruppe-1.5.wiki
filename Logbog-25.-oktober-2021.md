@@ -22,7 +22,7 @@ Klasserne Screen g Menu laver vi i UML-klassediagrammet nu, men de kommer til at
 
 Survey-klassen: Metoder til indsamling af data fra besvarelse af spørgeskemaerne kommer senere, når vi finder ud af hvordan vi opsætter en indsamling af data.  
 
-# Andet 
+# Indhold? 
 
 Vi har nu lavet forarbejdet til at begynde at programmere spillet, vi mangler dog noget på indholdssiden: Hvilke Entities (IoT-enheder) skal der være? Hvad skal spilleren lære i vores puzzles? Hvilke spørgsmål skal vi stille i vores før og efter surveys? 
 
