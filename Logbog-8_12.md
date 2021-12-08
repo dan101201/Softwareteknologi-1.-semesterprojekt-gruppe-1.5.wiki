@@ -18,30 +18,29 @@ Dataanalyse
 Spørgsmål til Jeppe:
 Har vi 2 eller 3 lag? Funktionen læser direkte fra en fil, men data er ikke del af en package..
 
-OPGAVER TIL FOLK:
-Skrevet inden Tir d. 14
+* OPGAVER TIL FOLK:
+* Skrevet inden Tir d. 14
 
-IMP 2 
+* IMP 2 
 
-Ændret movement D!
-Kobling af Præs og Domain. Scene to Room D!
-Lagdelt arkitektur, dependancy gameclass D
-surveyBefore og surveyAfter -> data -> utility N
-Fra array til kkordinater B
-fra #1 til #2, klasser vi ikke bruger, hvorfor B
-UDskift af scener S
-Hvordan puzzles virker S
+* Ændret movement D!
+* Kobling af Præs og Domain. Scene to Room D!
+* Lagdelt arkitektur, dependancy gameclass D
+* surveyBefore og surveyAfter -> data -> utility N
+* Fra array til kkordinater B
+* fra #1 til #2, klasser vi ikke bruger, hvorfor B
+* UDskift af scener S
+* Hvordan puzzles virker S
 
-Øvrigt
-Analyse af data fra brugere N
+* Øvrigt
+* Analyse af data fra brugere N
 
-Design
-#1 Gameboard array B
-Energibar S
-Software arkitektur D
+* Design
+* #1 Gameboard array B
+* Energibar S
+* Software arkitektur D
 
-#2 
-Scener S
-Progressbar S
-Arkitektur D
-
+* #2 
+* Scener S
+* Progressbar S
+* Arkitektur D
