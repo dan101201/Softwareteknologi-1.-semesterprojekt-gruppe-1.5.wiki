@@ -35,6 +35,10 @@ IMP 2
  Øvrigt
 * Analyse af data fra brugere N
 
+#1
+* Playermovement D
+* Puzzles S
+
  Design
  #1 Gameboard array B
 * Energibar S
