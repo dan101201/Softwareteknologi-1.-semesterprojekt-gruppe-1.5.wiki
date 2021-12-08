@@ -21,7 +21,7 @@ Har vi 2 eller 3 lag? Funktionen læser direkte fra en fil, men data er ikke del
  OPGAVER TIL FOLK:
  Skrevet inden Tir d. 14
 
-*IMP 2 
+IMP 2 
 
 * Ændret movement D!
 * Kobling af Præs og Domain. Scene to Room D!
