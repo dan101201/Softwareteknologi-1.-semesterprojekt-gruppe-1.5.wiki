@@ -26,13 +26,14 @@ IMP 2
 * Ændret movement D!
 * Kobling af Præs og Domain. Scene to Room D!
 * Lagdelt arkitektur, dependancy gameclass D
-* surveyBefore og surveyAfter -> data -> utility N
+* surveyBefore og surveyAfter -> data -> utility N SKREVET IND
 * Fra array til kkordinater B
 * fra #1 til #2, klasser vi ikke bruger, hvorfor B
 * UDskift af scener S
 * Hvordan puzzles virker S
 
  Øvrigt
+* Skaf data fra brugere N
 * Analyse af data fra brugere N
 
 #1
